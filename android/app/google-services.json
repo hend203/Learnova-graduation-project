@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "828289085086",
+    "project_id": "learnova-29a7c",
+    "storage_bucket": "learnova-29a7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828289085086:android:98acd87509b95cf0c0158f",
+        "android_client_info": {
+          "package_name": "com.example.learnova"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "828289085086-prgmk2ibkp6hf3vbfvcshmvlabflut3r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmRDCzQ_BrJKn_RUerN3YHbZXTZi-7-g8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "828289085086-prgmk2ibkp6hf3vbfvcshmvlabflut3r.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
